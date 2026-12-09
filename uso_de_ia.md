@@ -40,3 +40,10 @@ plt.show()
 ```
 
 **Lo qué hice:** Copiar y ejecutar el código generado revisando que funcione correctamente
+
+### Prompt 3 (13:50)
+**Lo que pedí:** "ya la ejecuté se ve una gráfica con mucho ruido y ya la guardé en github" (después de ejecutar la descarga de la curva de luz de WASP-18).
+
+**Lo que respondió la IA (resumido):** que el ruido es normal porque los datos aún no están limpios, y me dio un bloque de código con cuatro pasos: quitar valores vacíos y atípicos, normalizar el brillo, quitar la tendencia lenta de la estrella con `flatten` y promediar en bloques de unos 15 minutos con `bin`. También me explicó para qué sirve cada paso.
+
+**Qué hice con eso:** ejecuté el código en Colab y comprobé que la gráfica quedó como se esperaba, con las caídas de brillo más claras. El código completo quedó guardado en el notebook de GitHub.
