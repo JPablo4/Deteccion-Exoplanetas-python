@@ -19,3 +19,24 @@ from astropy.timeseries import BoxLeastSquares
 ```
 
 **Lo que hice:** Instalar la librería faltante y declarar las que se usarán
+
+## Prompt 2 (13:28)
+**Lo que pedí:** Listo, ahora que sigue?
+
+**Respuesta de la IA:** Ahora viene la parte divertida: descargar los datos.
+
+En una celda nueva (botón + Código) pega esto y ejecútala:
+```python
+# Buscar observaciones de TESS para WASP-18 (una estrella con un planeta ya confirmado)
+resultados = lk.search_lightcurve("WASP-18", mission="TESS", author="SPOC", exptime=120)
+print(resultados)
+
+# Descargar la primera curva de luz de la lista
+lc = resultados[0].download()
+
+# Graficar el brillo de la estrella a lo largo del tiempo
+lc.plot()
+plt.show()
+```
+
+**Lo qué hice:** Copiar y ejecutar el código generado revisando que funcione correctamente
