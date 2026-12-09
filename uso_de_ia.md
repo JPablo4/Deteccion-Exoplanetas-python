@@ -55,9 +55,16 @@ plt.show()
 
 **Qué hice con eso:** ejecuté el código en Colab y comprobé que los picos más altos del periodograma tienen un periodo menor a un día, como se esperaba.
 
-### Prompt 14:20
+### Prompt (14:20)
 **Lo que pedí:** "Ahora si continuemos, sigue calcular el radio, cómo se haría en el código?" 
 
 **Lo que respondió la IA:** me propuso el paso de interpretación y me dio un bloque de código que calcula la señal/ruido de la profundidad y estima el tamaño del planeta: la raíz cuadrada de la profundidad da la razón entre el radio del planeta y el de la estrella, y al multiplicarla por el radio de la estrella (un valor aproximado de la literatura) se obtiene el radio del planeta en radios de Júpiter. También me indicó que debería compararlo con los valores publicados y que el método es simple porque, por ejemplo, ignora el oscurecimiento del borde de la estrella.
 
 **Qué hice con eso:** ejecuté el código en Colab y obtuve una estimación del radio del planeta
+
+### Prompt (17:20)
+**Lo que pedí:** Solo salieron 4 gráficas sin las de la curva original, la normalización y el aplanado, qué hago para que muestre las gráficas del proceso?
+
+**Lo que respondió la IA:** Me explicó que la celda que solo define la función no muestra nada hasta que se llama, y cómo comprobar si la función existe. Después confirmó que la función solo dibujaba el periodograma y la curva doblada, y me dio un bloque de código para agregar tres gráficas del proceso (original, normalizada y aplanada).
+
+**Qué hice con eso:** Ejecuté la función y obtuve las gráficas faltantes.
