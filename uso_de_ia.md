@@ -53,4 +53,4 @@ plt.show()
 
 **Lo que respondió la IA:** me dio un bloque de código que aplica BLS (`BoxLeastSquares` de astropy) para encontrar el periodo, la profundidad y la duración del tránsito, y que dibuja el periodograma y la curva doblada sobre el periodo encontrado. Después, para verificar mi resultado, buscó los valores publicados de WASP-18 b: un periodo de unos 0.94 días, una caída de brillo cercana al 1 % y una duración de unas 2.1 horas. También me explicó que en el periodograma pueden aparecer picos más pequeños en la mitad y el doble del periodo real (armónicos).
 
-**Qué hice con eso:** ejecuté el código en Colab y comprobé que los picos más altos del periodograma tienen un periodo menor a un día, como se esperaba. Comparé mis valores con los publicados y guardé el avance en GitHub.
+**Qué hice con eso:** ejecuté el código en Colab y comprobé que los picos más altos del periodograma tienen un periodo menor a un día, como se esperaba.
