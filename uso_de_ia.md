@@ -54,3 +54,10 @@ plt.show()
 **Lo que respondió la IA:** me dio un bloque de código que aplica BLS (`BoxLeastSquares` de astropy) para encontrar el periodo, la profundidad y la duración del tránsito, y que dibuja el periodograma y la curva doblada sobre el periodo encontrado. Después, para verificar mi resultado, buscó los valores publicados de WASP-18 b: un periodo de unos 0.94 días, una caída de brillo cercana al 1 % y una duración de unas 2.1 horas. También me explicó que en el periodograma pueden aparecer picos más pequeños en la mitad y el doble del periodo real (armónicos).
 
 **Qué hice con eso:** ejecuté el código en Colab y comprobé que los picos más altos del periodograma tienen un periodo menor a un día, como se esperaba.
+
+### Prompt 14:20
+**Lo que pedí:** "Ahora si continuemos, sigue calcular el radio, cómo se haría en el código?" 
+
+**Lo que respondió la IA:** me propuso el paso de interpretación y me dio un bloque de código que calcula la señal/ruido de la profundidad y estima el tamaño del planeta: la raíz cuadrada de la profundidad da la razón entre el radio del planeta y el de la estrella, y al multiplicarla por el radio de la estrella (un valor aproximado de la literatura) se obtiene el radio del planeta en radios de Júpiter. También me indicó que debería compararlo con los valores publicados y que el método es simple porque, por ejemplo, ignora el oscurecimiento del borde de la estrella.
+
+**Qué hice con eso:** ejecuté el código en Colab y obtuve una estimación del radio del planeta
