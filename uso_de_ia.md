@@ -2,6 +2,7 @@
 **Herramienta:** Claude.
 **¿Cómo se usó?:** apoyo para explicar conceptos y generar o corregir código en Python. La elección del tema, los datos a analizar y la interpretación de resultados son decisión mía.
 
+# 9/12/2026
 ## Prompt (13:13)
 **Lo que pedí:** cómo preparar el colab para empezar a programar? es decir, qué librerías o códigos hacen falta y cómo guardarlo en github, se gurdará solo el avance el código en github?
 
@@ -68,3 +69,40 @@ plt.show()
 **Lo que respondió la IA:** Me explicó que la celda que solo define la función no muestra nada hasta que se llama, y cómo comprobar si la función existe. Después confirmó que la función solo dibujaba el periodograma y la curva doblada, y me dio un bloque de código para agregar tres gráficas del proceso (original, normalizada y aplanada).
 
 **Qué hice con eso:** Ejecuté la función y obtuve las gráficas faltantes.
+
+## **Nota:** A partir de aquí, por la prisa, dejé de anotar las horas y las entradas siguientes las redacté después, a partir del historial de la conversación, agrupando varias consultas parecidas en una sola entrada. El orden de las entradas corresponde al orden real de las consultas sin omitir ninguna etapa del trabajo.
+
+### Prompt
+**Lo que pedí:** "A partir de ese punto ayudame a avanzar rápido, después de cada respuesta me preguntas si tengo dudas y si no, generarame la entrada del registro de prompts para añadirla a uso de ia en github".
+
+**Lo que respondió la IA:** aceptó ese flujo y desde entonces redactó las entradas del registro a partir de la conversación, recordándome que debía revisar que la parte de "Qué hice con eso" fuera cierta y completarla con lo que realmente hice.
+
+**Qué hice con eso:** copié las entradas generadas, las revisé, corregí lo que no coincidía con lo que hice y las pegué en el registro. Esto significa que el texto de varias entradas fue redactado por la IA y revisado por mí.
+
+### Prompt
+**Lo que pedí:** "oye, pero la gráfica original de cada estrella solo son puntitos y no se ven rayas como las de WASP-18 a qué se debe?"
+
+**Lo que respondió la IA:** que la diferencia venía del código: en WASP-18 se usó `lc.plot()`, que une los puntos con una línea, y en las gráficas del proceso se usó `.scatter()`, que dibuja solo puntos. Me dio una versión con `plot` y `linewidth=0.5`.
+
+**Qué hice con eso:** cambié scatter por plo` en las gráficas del proceso y volví a ejecutar la función.
+
+### Prompt
+**Lo que pedí:** "Noté que faltó agregar esto al código las líneas de señal/ruido y radio del planeta que vi en la celda de WASP-18".
+
+**Lo que respondió la IA:** Aclaró que esas líneas sí estaban en la función, pero detectó un error suyo: la señal/ruido salía en 0.1 porque el código que me dio no le pasaba las incertidumbres (`dy`) a BLS. Me indicó cómo corregirlo.
+
+**Qué hice con eso:** Corregí la función y en la celda de WASP-18, y volví a ejecutar. La señal/ruido de WASP-18 pasó a 49.
+
+### Prompt
+**Lo que pedí:** pegué los resultados corregidos de las tres estrellas, mostré mi celda de WASP-18 y pregunté dónde cambiar las duraciones. Después noté que faltaba la línea "Radio del planeta / radio de la estrella" en dos estrellas.
+
+**Lo que respondió la IA:** interpretó los resultados (WASP-18 validó el método, TOI-1032 fue una señal fuerte y TOI-1106 una señal débil e inestable). Me indicó cambiar la lista de duraciones en la celda de WASP-18 y en la función, y reconoció que había olvidado imprimir la razón de radios en la función, con el bloque corregido. Me advirtió de no seguir moviendo parámetros hasta obtener un resultado "bonito".
+
+**Qué hice con eso:** cambié la lista de duraciones, corregí el bloque del radio y volví a ejecutar las tres estrellas.
+
+### Prompt
+**Lo que pedí:** "cómo comparamos los datos medidos con los reportados en el TESS?"
+
+**Lo que respondió la IA:** me dio la función `comparar` para calcular la diferencia entre mis resultados y los de la tabla, y me explicó qué columnas buscar. Con los datos, concluyó que TOI-1032 coincidía (periodo con 0.05 % de diferencia, profundidad 31 % menor) y que TOI-1106 no se había recuperado. Reconoció que el rango de búsqueda de la función llegaba solo hasta 8 días, mientras que el periodo de la tabla es de 11.11 días, y me indicó volver a correrla con `periodo_max=15`. Como la nueva corrida repitió el mismo resultado, propuso una búsqueda dirigida y revisar los sectores usados.
+
+**Qué hice con eso:** ejecuté comparar con los valores de la tabla y repetí la corrida de TOI-1106 con el rango ampliado, el resultado no coincidió con el periodo de la tabla, así que lo registré como no recuperado.
