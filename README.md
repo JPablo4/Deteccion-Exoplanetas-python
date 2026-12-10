@@ -39,8 +39,6 @@ https://colab.research.google.com/github/JPablo4/Deteccion-Exoplanetas-python/bl
 
 ## Reporte
 
-[Reporte en Overleaf (solo lectura)]([ENLACE])
 
 ## Nota
-
 Los resultados son señales compatibles con tránsitos de posibles planetas, no descubrimientos confirmados.
