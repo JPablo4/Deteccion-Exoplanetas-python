@@ -32,7 +32,8 @@ Los datos son curvas de luz de TESS con cadencia de 2 minutos, procesadas por el
 
 ## Cómo ejecutarlo
 
-1. Abre el notebook en Google Colab: [Abrir en Colab](https://colab.research.google.com/github/[USUARIO]/[REPOSITORIO]/blob/main/[nombre_del_notebook].ipynb)
+1. Abre el notebook en Google Colab: [Abrir en Colab]
+https://colab.research.google.com/github/JPablo4/Deteccion-Exoplanetas-python/blob/main/proyecto_exoplanetas.ipynb
 2. Ejecuta las celdas en orden. La primera instala `lightkurve`.
 3. Se necesita conexión a internet, porque los datos se descargan de MAST (el archivo de la NASA).
 
