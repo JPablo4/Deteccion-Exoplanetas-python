@@ -37,8 +37,5 @@ https://colab.research.google.com/github/JPablo4/Deteccion-Exoplanetas-python/bl
 2. Ejecuta las celdas en orden. La primera instala `lightkurve`.
 3. Se necesita conexión a internet, porque los datos se descargan de MAST (el archivo de la NASA).
 
-## Reporte
-
-
 ## Nota
 Los resultados son señales compatibles con tránsitos de posibles planetas, no descubrimientos confirmados.
