@@ -106,3 +106,15 @@ plt.show()
 **Lo que respondió la IA:** me dio la función `comparar` para calcular la diferencia entre mis resultados y los de la tabla, y me explicó qué columnas buscar. Con los datos, concluyó que TOI-1032 coincidía (periodo con 0.05 % de diferencia, profundidad 31 % menor) y que TOI-1106 no se había recuperado. Reconoció que el rango de búsqueda de la función llegaba solo hasta 8 días, mientras que el periodo de la tabla es de 11.11 días, y me indicó volver a correrla con `periodo_max=15`. Como la nueva corrida repitió el mismo resultado, propuso una búsqueda dirigida y revisar los sectores usados.
 
 **Qué hice con eso:** ejecuté comparar con los valores de la tabla y repetí la corrida de TOI-1106 con el rango ampliado, el resultado no coincidió con el periodo de la tabla, así que lo registré como no recuperado.
+
+## Resumen del apoyo de la IA en la redacción del reporte
+
+Por falta de tiempo, en la etapa final usé la IA para redactar buena parte del reporte: me dio borradores que yo revisé y corregí.
+
+- **Estructura y formato:** adaptar la plantilla de mis reportes de laboratorio, revisar el código LaTeX y acomodar figuras, tabla y anexos.
+- **Preguntas de investigación:** me propuso varias y yo elegí tres y las ajusté a mi trabajo.
+- **Marco teórico:** parafrasear textos extensos de las fuentes que yo seleccioné y acomodar la bibliografía.
+- **Redacción de secciones a partir de mis resultados:** borradores de la metodología, los resultados, la discusión y conclusiones, el resumen y los anexos, que revisé y ajusté. La introducción y la subsección del método de tránsito las escribí yo, y la IA solo me señaló correcciones.
+- **Revisión de contenido:** señaló imprecisiones en mi introducción y en las citas.
+
+Los resultados del análisis son míos, revisé las conclusiones y verifiqué las referencias; también corregí errores que la IA cometió durante el trabajo.
